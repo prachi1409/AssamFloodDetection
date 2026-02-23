@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Assam Flood Alert System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">🌧 Assam Flood Alert System</div>
+  <ul>
+    <li class="active">Dashboard</li>
+    <li onclick="location.href='risk-map.html'">Risk Map</li>
+    <li onclick="location.href='alerts.html'">Alerts</li>
+    <li onclick="location.href='forecast.html'">Forecast</li>
+    <li onclick="location.href='about.html'">About</li>
+  </ul>
+  <div class="time">Assam, India • <span id="time"></span></div>
+</nav>
+
+<div class="alert-banner">
+⚠ High Flood Risk in Assam (Next 24 Hours) – 12 Districts on Alert
+</div>
+
+<section class="cards">
+  <div class="card red">
+    <h3>HIGH</h3>
+    <p>Risk Level</p>
+    <span>12 districts</span>
+  </div>
+
+  <div class="card red">
+    <h3>82%</h3>
+    <p>Flood Probability</p>
+  </div>
+
+  <div class="card yellow">
+    <h3>120 mm</h3>
+    <p>Expected Rainfall</p>
+  </div>
+
+  <div class="card red">
+    <h3>84.2 m</h3>
+    <p>River Water Level</p>
+  </div>
+</section>
+
+<section class="charts">
+  <div class="chart-box">
+    <h2>7-Day Rainfall Prediction</h2>
+    <canvas id="rainChart"></canvas>
+  </div>
+
+  <div class="chart-box">
+    <h2>Flood Probability</h2>
+    <div class="gauge">82%</div>
+  </div>
+</section>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>
